@@ -1,0 +1,8 @@
+'ConvexIntersectionChecks.positiveTurn' does not depend on any axioms
+'ConvexIntersectionChecks.originInside' does not depend on any axioms
+'ConvexIntersectionChecks.adjacentNormal' does not depend on any axioms
+'ConvexIntersectionChecks.changedCornerLeft' does not depend on any axioms
+'ConvexIntersectionChecks.changedCornerRight' does not depend on any axioms
+'ConvexIntersectionChecks.unchangedCorner' does not depend on any axioms
+'ConvexIntersectionChecks.comparisonCrossProduct' does not depend on any axioms
+'ConvexIntersectionChecks.fingerComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
